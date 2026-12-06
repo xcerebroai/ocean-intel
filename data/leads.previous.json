@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-04T10:00:17Z",
-  "source_commit": "f1da16e",
+  "generated_at": "2026-12-05T10:00:20Z",
+  "source_commit": "60b4b4e",
   "county": "Ocean",
   "state": "NJ",
   "gis_deep_link_template": "https://maps.nj.gov/arcgis/rest/services/Applications/NJ_TaxListSearch/MapServer/2/query?where=PAMS_PIN%3D%27{pid}%27&outFields=*&returnGeometry=false&f=html",
@@ -86,15 +86,15 @@
     "6+": 0
   },
   "total_signals": 269,
-  "new_in_24h": 14,
+  "new_in_24h": 0,
   "most_stacked_count": 2,
   "parcel_total": 298601,
   "lead_total": 260,
   "clerk_heartbeat": {
-    "verifyDate": "2026-12-02T00:00:00",
-    "lastDocumentRecordedDateTime": "12/03/2026 03:47:50 PM",
-    "lastDocumentRecordedInfo": "Book 20576 Page 38 Inst# 2026096616",
-    "fetched_at": "2026-12-04T10:00:06.662148+00:00"
+    "verifyDate": "2026-12-03T00:00:00",
+    "lastDocumentRecordedDateTime": "12/04/2026 06:43:04 PM",
+    "lastDocumentRecordedInfo": "Book 20577 Page 701 Inst# 2026096990",
+    "fetched_at": "2026-12-05T10:00:09.844855+00:00"
   },
   "clerk_ingest_status": {
     "opra_last_received": null,
@@ -16684,7 +16684,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1524_43_62.06",
@@ -16756,7 +16756,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1513_314_11",
@@ -16827,7 +16827,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1508_794.13_16",
@@ -16898,7 +16898,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1519_52.39_4",
@@ -16969,7 +16969,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1513_780_9",
@@ -17040,7 +17040,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1505_11.46_6",
@@ -17109,7 +17109,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1515_174.06_22",
@@ -17181,7 +17181,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1515_1248_42.01",
@@ -17250,7 +17250,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1508_192.38_26",
@@ -17322,7 +17322,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1517_325.414_16",
@@ -17391,7 +17391,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1524_60_21",
@@ -17464,7 +17464,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "orphan:sheriff_foreclosures:CH 780675:29-19",
@@ -18562,7 +18562,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "orphan:sheriff_foreclosures:CH 780826:476-37,38,39,40,41",
@@ -18623,7 +18623,7 @@
         }
       ],
       "last_signal_date": "2026-12-15",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     }
   ]
 }
