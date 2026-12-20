@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-18T10:00:15Z",
-  "source_commit": "87d27de",
+  "generated_at": "2026-12-19T10:00:16Z",
+  "source_commit": "4b9732f",
   "county": "Ocean",
   "state": "NJ",
   "gis_deep_link_template": "https://maps.nj.gov/arcgis/rest/services/Applications/NJ_TaxListSearch/MapServer/2/query?where=PAMS_PIN%3D%27{pid}%27&outFields=*&returnGeometry=false&f=html",
@@ -86,15 +86,15 @@
     "6+": 0
   },
   "total_signals": 264,
-  "new_in_24h": 20,
+  "new_in_24h": 0,
   "most_stacked_count": 2,
   "parcel_total": 298601,
   "lead_total": 258,
   "clerk_heartbeat": {
-    "verifyDate": "2026-12-16T00:00:00",
-    "lastDocumentRecordedDateTime": "12/17/2026 03:54:44 PM",
-    "lastDocumentRecordedInfo": "Book 20588 Page 1677 Inst# 2026100384",
-    "fetched_at": "2026-12-18T10:00:06.548344+00:00"
+    "verifyDate": "2026-12-17T00:00:00",
+    "lastDocumentRecordedDateTime": "12/18/2026 02:56:07 PM",
+    "lastDocumentRecordedInfo": "Book 20590 Page 285 Inst# 2026100734",
+    "fetched_at": "2026-12-19T10:00:07.792082+00:00"
   },
   "clerk_ingest_status": {
     "opra_last_received": null,
@@ -8124,7 +8124,7 @@
       "deed_page": "01779",
       "calc_acre": 0.1845,
       "dwell": 1,
-      "years_owned": 3,
+      "years_owned": 4,
       "patterns": [
         "foreclosure"
       ],
@@ -15878,7 +15878,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1508_412.10_12",
@@ -15949,7 +15949,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1530_21.20_21",
@@ -16021,7 +16021,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1508_192.42_15",
@@ -16090,7 +16090,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1531_44.174_4",
@@ -16161,7 +16161,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1508_540.05_7",
@@ -16230,7 +16230,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1515_1587_1222.02",
@@ -16301,7 +16301,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1507_159_171",
@@ -16370,7 +16370,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1517_191.02_40",
@@ -16441,7 +16441,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1513_168_16",
@@ -16512,7 +16512,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1531_147.37_307",
@@ -16584,7 +16584,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1507_755_37_C0104",
@@ -16653,7 +16653,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1507_903.22_21",
@@ -16722,7 +16722,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1517_285.02_23",
@@ -16793,7 +16793,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1530_21.14_5",
@@ -16864,7 +16864,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1515_524.01_90",
@@ -16935,7 +16935,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1501_92.82_7",
@@ -17006,7 +17006,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1508_414.02_3",
@@ -17077,7 +17077,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "1508_400.06_16",
@@ -17149,7 +17149,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     },
     {
       "pid": "orphan:sheriff_foreclosures:CH 780675:29-19",
@@ -18369,7 +18369,7 @@
         }
       ],
       "last_signal_date": "2027-01-05",
-      "is_new_in_24h": true
+      "is_new_in_24h": false
     }
   ]
 }
