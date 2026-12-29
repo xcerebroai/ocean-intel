@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-27T10:00:16Z",
-  "source_commit": "73d1846",
+  "generated_at": "2026-12-28T10:00:22Z",
+  "source_commit": "4613719",
   "county": "Ocean",
   "state": "NJ",
   "gis_deep_link_template": "https://maps.nj.gov/arcgis/rest/services/Applications/NJ_TaxListSearch/MapServer/2/query?where=PAMS_PIN%3D%27{pid}%27&outFields=*&returnGeometry=false&f=html",
@@ -92,9 +92,9 @@
   "lead_total": 242,
   "clerk_heartbeat": {
     "verifyDate": "2026-12-23T00:00:00",
-    "lastDocumentRecordedDateTime": "12/24/2026 02:06:15 PM",
-    "lastDocumentRecordedInfo": "Book 20595 Page 723 Inst# 2026102246",
-    "fetched_at": "2026-12-27T10:00:07.711406+00:00"
+    "lastDocumentRecordedDateTime": "12/27/2026 11:34:27 AM",
+    "lastDocumentRecordedInfo": "Book 20595 Page 724 Inst# 2026102247",
+    "fetched_at": "2026-12-28T10:00:13.892249+00:00"
   },
   "clerk_ingest_status": {
     "opra_last_received": null,
@@ -7138,7 +7138,7 @@
       "deed_page": "00022",
       "calc_acre": 0.63,
       "dwell": 1,
-      "years_owned": 27,
+      "years_owned": 28,
       "patterns": [
         "foreclosure"
       ],
