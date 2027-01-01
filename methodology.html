@@ -44,7 +44,7 @@ th { background: var(--panel); color: var(--text); font-weight: 600; }
 <header>
   <p><a href="./index.html">← Back to dashboard</a></p>
   <h1>Methodology</h1>
-  <p class="muted">Ocean Intel turns 12+ public-records sources into a single tiered list of motivated-seller leads. <strong>This page is generated from the live data</strong> — no hand-written drift. Schema <code>v2.0</code>. Generated 2026-12-31T10:00:19Z (commit <code>dae8af5</code>).</p>
+  <p class="muted">Ocean Intel turns 12+ public-records sources into a single tiered list of motivated-seller leads. <strong>This page is generated from the live data</strong> — no hand-written drift. Schema <code>v2.0</code>. Generated 2027-01-01T10:00:17Z (commit <code>a4bb7d9</code>).</p>
 </header>
 
 <div class="toc"><strong>Contents</strong>
@@ -146,12 +146,12 @@ CLERK_SESSION_SEEDED_AT=2026-05-05T13:42:00Z</pre>
 <h2 id="sources">Source inventory (live, from HEARTBEAT.json)</h2>
 <table>
   <thead><tr><th>Source</th><th>Last status</th><th>Last success</th><th>Signals attached</th></tr></thead>
-  <tbody><tr><td><code>nj_modiv_parcels</code></td><td>skipped</td><td>2026-12-30T10:00:01.940087+00:00</td><td>0</td></tr><tr><td><code>sheriff_foreclosures</code></td><td>ok</td><td>2026-12-30T10:00:05.967735+00:00</td><td>248</td></tr><tr><td><code>civilview_sales</code></td><td>ok</td><td>2026-12-30T10:00:06.961174+00:00</td><td>0</td></tr><tr><td><code>clerk_metadata</code></td><td>ok</td><td>2026-12-30T10:00:13.253927+00:00</td><td>0</td></tr><tr><td><code>clerk_seeded</code></td><td>skipped</td><td>2026-12-30T10:00:13.254441+00:00</td><td>0</td></tr><tr><td><code>clerk_opra_ingest</code></td><td>ok</td><td>2026-12-30T10:00:13.314105+00:00</td><td>0</td></tr></tbody>
+  <tbody><tr><td><code>nj_modiv_parcels</code></td><td>skipped</td><td>2026-12-31T10:00:01.710993+00:00</td><td>0</td></tr><tr><td><code>sheriff_foreclosures</code></td><td>ok</td><td>2026-12-31T10:00:06.213794+00:00</td><td>248</td></tr><tr><td><code>civilview_sales</code></td><td>ok</td><td>2026-12-31T10:00:07.235279+00:00</td><td>0</td></tr><tr><td><code>clerk_metadata</code></td><td>ok</td><td>2026-12-31T10:00:13.692712+00:00</td><td>0</td></tr><tr><td><code>clerk_seeded</code></td><td>skipped</td><td>2026-12-31T10:00:13.692712+00:00</td><td>0</td></tr><tr><td><code>clerk_opra_ingest</code></td><td>ok</td><td>2026-12-31T10:00:13.778299+00:00</td><td>0</td></tr></tbody>
 </table>
 <div class="note">
 Detailed source inventory — including blocked sources, anti-bot encounters, and OPRA fallback paths — lives in <a href="https://github.com/xcerebroai/ocean-intel/blob/main/RECON.md" target="_blank">RECON.md</a> on GitHub.
 </div>
-<p>Sheriff parser QA: <strong>35/35 valid (100.0%)</strong>. Threshold ≥90.0%. Quarantine count: 0.</p>
+<p>Sheriff parser QA: <strong>34/34 valid (100.0%)</strong>. Threshold ≥90.0%. Quarantine count: 0.</p>
 
 <h2 id="two-truths">Two-Truths invariant</h2>
 <p>The dashboard's stat tiles ("Total: 242, Foreclosure: 241, Tax: 0, …") and the rendered table rows are derived from <em>the same</em> <code>matches(lead)</code> function. There is no separate counter, no parallel filter pipeline. The single source of truth is enforced two ways:</p>
