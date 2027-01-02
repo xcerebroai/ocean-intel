@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2027-01-01T10:00:17Z",
-  "source_commit": "a4bb7d9",
+  "generated_at": "2027-01-02T10:00:18Z",
+  "source_commit": "3647ba8",
   "county": "Ocean",
   "state": "NJ",
   "gis_deep_link_template": "https://maps.nj.gov/arcgis/rest/services/Applications/NJ_TaxListSearch/MapServer/2/query?where=PAMS_PIN%3D%27{pid}%27&outFields=*&returnGeometry=false&f=html",
@@ -92,9 +92,9 @@
   "lead_total": 242,
   "clerk_heartbeat": {
     "verifyDate": "2026-12-30T00:00:00",
-    "lastDocumentRecordedDateTime": "12/31/2026 03:53:11 PM",
-    "lastDocumentRecordedInfo": "Book 20600 Page 1167 Inst# 2026103752",
-    "fetched_at": "2027-01-01T10:00:06.999987+00:00"
+    "lastDocumentRecordedDateTime": "01/01/2027 10:06:45 AM",
+    "lastDocumentRecordedInfo": "Book 20600 Page 1173 Inst# 2027000003",
+    "fetched_at": "2027-01-02T10:00:07.048890+00:00"
   },
   "clerk_ingest_status": {
     "opra_last_received": null,

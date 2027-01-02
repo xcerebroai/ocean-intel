@@ -1,9 +1,9 @@
 {
-  "last_success_timestamp": "2027-01-01T10:00:17.818553+00:00",
+  "last_success_timestamp": "2027-01-02T10:00:18.354626+00:00",
   "pipeline_status": "ok",
   "sources": {
     "nj_modiv_parcels": {
-      "last_success": "2027-01-01T10:00:01.673168+00:00",
+      "last_success": "2027-01-02T10:00:01.377496+00:00",
       "last_status": "skipped",
       "records": 298147,
       "dry_run": true,
@@ -11,37 +11,37 @@
       "elapsed_s": 7.070129
     },
     "sheriff_foreclosures": {
-      "last_success": "2027-01-01T10:00:05.824893+00:00",
+      "last_success": "2027-01-02T10:00:05.595894+00:00",
       "last_status": "ok",
       "records": 77,
       "dry_run": true,
-      "elapsed_s": 4.147679,
+      "elapsed_s": 4.215856,
       "last_error": "exit 1"
     },
     "civilview_sales": {
-      "last_success": "2027-01-01T10:00:06.796292+00:00",
+      "last_success": "2027-01-02T10:00:06.838230+00:00",
       "last_status": "ok",
       "records": 0,
       "dry_run": true,
-      "elapsed_s": 0.96939
+      "elapsed_s": 1.240307
     },
     "clerk_metadata": {
-      "last_success": "2027-01-01T10:00:13.130406+00:00",
+      "last_success": "2027-01-02T10:00:13.188758+00:00",
       "last_status": "ok",
       "records": 1,
       "dry_run": true,
-      "elapsed_s": 6.334114
+      "elapsed_s": 6.348511
     },
     "clerk_seeded": {
-      "last_success": "2027-01-01T10:00:13.130406+00:00",
+      "last_success": "2027-01-02T10:00:13.188758+00:00",
       "last_status": "skipped",
       "skipped": "env_not_configured"
     },
     "clerk_opra_ingest": {
-      "last_success": "2027-01-01T10:00:13.197173+00:00",
+      "last_success": "2027-01-02T10:00:13.254217+00:00",
       "last_status": "ok",
       "dry_run": true,
-      "elapsed_s": 0.063695
+      "elapsed_s": 0.063943
     }
   },
   "failed_sources": []
